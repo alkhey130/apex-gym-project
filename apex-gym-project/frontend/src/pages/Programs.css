@@ -1,0 +1,170 @@
+.programs-page {
+  padding-top: 80px;
+  min-height: 100vh;
+}
+
+.programs-hero {
+  padding: 6rem 5%;
+  text-align: center;
+  background: linear-gradient(135deg, var(--darker), var(--dark));
+}
+
+.programs-hero h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3rem, 8vw, 5rem);
+  letter-spacing: 3px;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.programs-hero p {
+  font-size: 1.2rem;
+  color: var(--gray);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.message {
+  padding: 1rem 5%;
+  text-align: center;
+  font-weight: 600;
+  margin: 2rem 0;
+}
+
+.message.success {
+  background: rgba(0, 255, 133, 0.1);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.message.error {
+  background: rgba(255, 60, 0, 0.1);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+
+.programs-grid-section {
+  padding: 4rem 5%;
+  background: var(--dark);
+}
+
+.programs-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.program-card {
+  background: var(--darker);
+  border: 1px solid rgba(255, 60, 0, 0.2);
+  overflow: hidden;
+  transition: all 0.3s;
+}
+
+.program-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary);
+  box-shadow: 0 20px 40px rgba(255, 60, 0, 0.2);
+}
+
+.program-header {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.program-category {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.program-difficulty {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.program-body {
+  padding: 2rem;
+}
+
+.program-body h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.program-description {
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  min-height: 80px;
+}
+
+.program-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 60, 0, 0.05);
+  border: 1px solid rgba(255, 60, 0, 0.1);
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.detail-label {
+  font-size: 0.85rem;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.detail-value {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.program-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 60, 0, 0.1);
+}
+
+.program-price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.program-footer .btn {
+  padding: 0.8rem 2rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .programs-grid {
+    grid-template-columns: 1fr;
+  }
+}
